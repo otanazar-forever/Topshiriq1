@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Loyiham</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">Mening Loyiham</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#" class="nav-link active">Bosh sahifa</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Loyihalar</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Biz haqimizda</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Bog‘lanish</a></li>
+                </ul>
+                <form class="d-flex ms-lg-3 mt-3 mt-lg-0" role="search">
+                    <input class="form-control form-control-sm me-2" type="search" placeholder="Qidirish">
+                    <button class="btn btn-light btn-sm" type="submit">Izla</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="text-center my-5 container">
+        <h1 class="fw-bold display-5">Xush kelibsiz!</h1>
+        <p class="text-muted fs-5">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Adipisci, ad?</p>
+    </header>
+
+    <!-- Progress Section -->
+    <section class="container mb-5">
+        <h4 class="mb-3 fw-semibold text-center">Ko‘nikmalar darajasi (Progress)</h4>
+        <div class="col-lg-8 mx-auto">
+            <div class="mb-3">
+                <label class="fw-semibold">HTML5</label>
+                <div class="progress">
+                    <div class="progress-bar bg-success" style="width:95%">95%</div>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label class="fw-semibold">CSS3</label>
+                <div class="progress">
+                    <div class="progress-bar bg-info" style="width:90%">90%</div>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label class="fw-semibold">JavaScript</label>
+                <div class="progress">
+                    <div class="progress-bar bg-warning text-dark" style="width:80%">80%</div>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label class="fw-semibold">React.js</label>
+                <div class="progress">
+                    <div class="progress-bar bg-danger" style="width:75%">75%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Cards -->
+    <section class="container mb-5">
+        <h4 class="mb-3 fw-semibold text-center">Ma'lumotlar to‘plami</h4>
+        <div class="row g-4">
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title fw-semibold">Dasturlash tillari</h5>
+                        <p class="card-text text-muted">Dunyoda 700 dan ortiq dasturlash tili mavjud. Python,
+                            JavaScript, Java, C++ kabi tillar eng ko‘p ishlatiladiganlar qatoriga kiradi.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title fw-semibold">Web dizayn</h5>
+                        <p class="card-text text-muted">Zamonaviy web-saytlar responsive bo‘lishi, foydalanuvchi
+                            tajribasiga e’tibor qaratilishi kerak. Bootstrap — ajoyib yechim!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4 mx-auto">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title fw-semibold">Ma'lumotlar bazasi</h5>
+                        <p class="card-text text-muted">SQL, NoSQL, PostgreSQL, MongoDB kabi tizimlar orqali
+                            ma’lumotlarni xavfsiz saqlash va boshqarish mumkin.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table Section -->
+    <section class="container mb-5">
+        <h4 class="mb-3 fw-semibold text-center">Maqolalar ro‘yxati (Pagination)</h4>
+        <p class="text-muted text-center">Quyidagi jadvalda 50 ta maqolaning bir qismi ko‘rsatilgan.</p>
+
+        <div class="table-responsive">
+            <table class="table table-striped align-middle">
+                <thead class="table-primary">
+                    <tr>
+                        <th>ID</th>
+                        <th>Sarlavha</th>
+                        <th>Muallif</th>
+                        <th>Sana</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Bootstrap 5 bilan ishlash</td>
+                        <td>Azizbek</td>
+                        <td>2025-10-01</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>JavaScript asoslari</td>
+                        <td>Zarina</td>
+                        <td>2025-10-03</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>React komponentlari</td>
+                        <td>Jasur</td>
+                        <td>2025-10-05</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>CSS Grid tizimi</td>
+                        <td>Nigina</td>
+                        <td>2025-10-07</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>API bilan ishlash</td>
+                        <td>Shohrux</td>
+                        <td>2025-10-09</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <nav aria-label="Pagination example">
+            <ul class="pagination justify-content-center flex-wrap">
+                <li class="page-item disabled"><a class="page-link">Oldingi</a></li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item"><a class="page-link" href="#">4</a></li>
+                <li class="page-item"><a class="page-link" href="#">5</a></li>
+                <li class="page-item"><a class="page-link" href="#">Keyingi</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <!-- Why Bootstrap -->
+    <section class="container mb-5">
+        <h4 class="mb-3 fw-semibold text-center">Nega aynan Bootstrap?</h4>
+        <div class="col-lg-10 mx-auto">
+            <p class="text-muted">
+                Bootstrap — dunyoning eng mashhur front-end frameworkidir. U responsive dizayn, ko‘plab komponentlar
+                (navbar, card, modal, offcanvas, progress, accordion va h.k.) hamda JavaScript plaginlarini taklif
+                qiladi.
+            </p>
+            <p class="text-muted">
+                Siz ham o‘z loyihalaringizda Bootstrap’dan foydalanib, ajoyib ko‘rinadigan, mobil qurilmalarga mos
+                web-saytlar yaratishingiz mumkin.
+            </p>
+            <p class="text-muted">
+                Shuningdek, Bootstrap 5 dan boshlab jQuery ham kerak emas — barcha interaktivlik toza JavaScriptda
+                amalga
+                oshirilgan.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light text-center py-4">
+        <p class="mb-1">© 2025 MeningLoyiham. Barcha huquqlar himoyalangan.</p>
+        <div class="small">
+            <a href="#" class="text-decoration-none text-light mx-2">Shartlar</a> |
+            <a href="#" class="text-decoration-none text-light mx-2">Maxfiylik</a> |
+            <a href="#" class="text-decoration-none text-light mx-2">Aloqa</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
